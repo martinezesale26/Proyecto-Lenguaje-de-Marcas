@@ -5,14 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portada Principal</title>
     <style>
-        @font-face {
-            font-family: Titulo de la Web;
-            src: url(../Fuentes/blend_serif/Blend\ Serif.otf);
-        }
-        h1{
-            font-family: "Titulo de la Web", sans-serif;
-        }
-        body {
+         body {
             font-family: Arial, sans-serif;
             display: flex;
             flex-direction: column;
@@ -20,24 +13,48 @@
             background-color: #1a1a1a;
             color: #333333;
         }
+
+        @font-face {
+            font-family: Titulo de la Web;
+            src: url(../Fuentes/blend_serif/Blend\ Serif.otf);
+        }
+
+       .portada-principal h1 {
+            color: #ffffff; 
+            font-size: 2.8rem;
+            text-align: center;
+            letter-spacing: 2px;
+            border-bottom: 3px solid #007a33; 
+            padding-bottom: 8px;
+        }
+
+        .portada-principal img {
+            display: block;
+            width: 100%;
+            max-height: 65vh;
+            object-fit: cover;
+        }
+       
         .portada-principal{
-            flex: 1; 
+            flex: 1;
             display: flex;
+            flex-direction: column; 
             justify-content: center;
             align-items: center;
+            gap: 25px;
             padding: 20px;
-
         }
 
         .portada-principal a{
             display: block;
-            width: 90%;
-            max-width: 1100px;
+            width: fit-content;
+            max-width: 90%;
             border: 4px solid #ffffff;
-            border-radius: 10px;
+            border-radius: 12px;
             overflow: hidden;
 
         }
+
         footer {
             background-color: black;
             color: white ;
@@ -47,9 +64,16 @@
             padding: 25px 40px;
             border-top: 3px solid black;
         }
+
+        footer a{
+            color: #e0e0e0;
+            text-decoration: none;
+        }
+
         .columna-footer{
             flex: 1;
         }
+
         span{
             font-weight: bolder;
         }
