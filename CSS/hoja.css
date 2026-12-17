@@ -80,13 +80,6 @@ span {
     margin-bottom: 15px;
 }
 
-.cabecera-indice img {
-    width: 50%;
-    max-width: 700px;
-    height: auto;
-    border: 2px solid #ffffff;
-}
-
 .cuerpo-indice {
     flex: 1;
     padding: 150px 20px;
@@ -119,7 +112,12 @@ span {
 .tarjeta-ciudad img {
     width: 100%;
     height: 180px;
-    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-ciudad a{
+    width: 100%;
+    display: block;
 }
 
 /* Estilos del pie de página*/ 
