@@ -254,20 +254,31 @@ span {
 .slide {
     min-width: 100%;
     background-color: #f4f4f4;
-    padding-bottom: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
 .slide img {
-    width: 100%;
-    height: 320px;
+    width: auto;
+    height: 280px;
+    max-width: 100%;
+    max-height: 300px;
     display: block;
+    margin: 0 auto;
 }
 
 .pie-foto {
     font-size: 14px;
-    margin: 8px 0;
+    margin: 0;
 }
 
+.controles-carrusel{
+    margin-top: 2px;
+}
 .controles-carrusel a {
     display: inline-block;
     background-color: #1b3b2b;
@@ -278,18 +289,7 @@ span {
     font-size: 14px;
 }
 
-.indices-carrusel {
-    margin-top: 10px;
-}
 
-.indices-carrusel a {
-    display: inline-block;
-    border: 1px solid #007a33;
-    color: #007a33;
-    text-decoration: none;
-    padding: 4px 10px;
-    margin: 0 3px;
-}
 
 /*Imágenes de Monumentos*/
 .monumento {
