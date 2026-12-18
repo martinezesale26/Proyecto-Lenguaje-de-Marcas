@@ -408,3 +408,80 @@ footer a {
     font-size: 14px;
     text-align: left;
 }
+/*Estilo del blog*/
+/* Menú horizontal bajo la cabecera */
+.menu-principal {
+    background-color: #142c20;
+    padding: 12px 20px;
+}
+
+.menu-principal ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu-principal ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-principal ul li a:hover {
+    text-decoration: underline;
+    color: #e8e2d5;
+}
+
+/* Fondo múltiple aplicado al blog (degradado + imagen de fondo) */
+.fondo-multiple-blog {
+    background-image: linear-gradient(to bottom, rgba(250, 248, 245, 0.55), rgba(232, 226, 213, 0.65)), url("../Img/bandera.jpg");
+    background-position: center center, center center;
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, cover;
+    background-attachment: fixed, fixed;
+}
+
+/* Estilos de la página de blog */
+.contenido-blog {
+    flex: 1;
+    text-align: left;
+    padding: 10px;
+}
+
+.entrada-blog {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    padding: 25px;
+}
+
+.entrada-blog + .entrada-blog {
+    margin-top: 25px;
+}
+
+.entrada-blog h2 {
+    color: #007a33;
+    border-bottom: 2px solid #007a33;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+
+.meta-blog {
+    font-size: 13px;
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.entrada-blog img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+}
+
+.entrada-blog p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
