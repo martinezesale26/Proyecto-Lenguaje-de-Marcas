@@ -16,40 +16,60 @@
    <div class="zona-central">
     <main class="contenido-ciudad">
         <section class="bloque-seccion">
-            <h2>Historia de Sevilla</h2>
-            <p>Sevilla es una ciudad con más de dos mil años de historia. Fundada originalmente por los tartesios, pasó a llamarse Hispalis durante la época romana, momento en el que empezó a crecer como puerto fluvial gracias al río Guadalquivir. En el siglo VIII llegó la etapa musulmana bajo el nombre de Isbiliya, época en la que se construyeron algunos de sus monumentos más conocidos como la Giralda y el Alcázar.</p>
-            <p>Tras la conquista castellana en 1248, la ciudad vivió su mayor época de esplendor en los siglos XVI y XVII, cuando el puerto de Sevilla se convirtió en el centro del comercio entre España y América. Gracias a todo este pasado, hoy conserva uno de los cascos históricos más grandes de Europa.</p>
-            <div class="carrusel">
-                <div class="carrusel-imagenes">
-                    <div id="foto1" class="slide">
-                        <img src="../Img/sevilla1.jpeg" alt="Plaza de España">
-                        <p class="pie-foto">Vista de la Plaza de España</p>
-                        <div class="controles-carrusel"> 
-                            <a href="#foto3"><</a>
-                            <a href="#foto2">></a>
-                        </div>
-                    </div>
+    <h2>Historia de Sevilla</h2>
+    <p>Sevilla es una ciudad con más de dos mil años de historia. Fundada originalmente por los tartesios, pasó a llamarse Hispalis durante la época romana, momento en el que empezó a crecer como puerto fluvial gracias al río Guadalquivir. En el siglo VIII llegó la etapa musulmana bajo el nombre de Isbiliya, época en la que se construyeron algunos de sus monumentos más conocidos como la Giralda y el Alcázar.</p>
+    <p>Tras la conquista castellana en 1248, la ciudad vivió su mayor época de esplendor en los siglos XVI y XVII, cuando el puerto de Sevilla se convirtió en el centro del comercio entre España y América. Gracias a todo este pasado, hoy conserva uno de los cascos históricos más grandes de Europa.</p>
 
-                    <div id="foto2" class="slide">
-                        <img src="../Img/sevilla2.webp" alt="Rio Guadalquivir">
-                        <p class="pie-foto">El rio Guadalquivir y la Torre del Oro</p>
-                        <div class="controles-carrusel">
-                            <a href="#foto1"><</a>
-                            <a href="#foto3">></a>
-                        </div>
-                    </div>
-
-                    <div id="foto3" class="slide">
-                        <img src="../Img/sevilla3.jpg" alt="Barrio Santa Cruz">
-                        <p class="pie-foto">Barrio de Santa Cruz</p>
-                       <div class="controles-carrusel">
-                            <a href="#foto2"><</a>
-                            <a href="#foto1">></a>
-                        </div>
-                    </div>
+    <div class="carrusel">
+        <div class="carrusel-imagenes">
+            <div id="foto1" class="slide">
+                <div class="visor">
+                    <a href="#foto3" class="control"><</a>
+                    <img src="../Img/sevilla1.jpeg" alt="Plaza de España" title="Plaza de España">
+                    <a href="#foto2" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">Vista de la Plaza de España</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1" class="activo">1</a></li>
+                        <li><a href="#foto2">2</a></li>
+                        <li><a href="#foto3">3</a></li>
+                    </ul>
                 </div>
             </div>
-        </section>
+            <div id="foto2" class="slide">
+                <div class="visor">
+                    <a href="#foto1" class="control"><</a>
+                    <img src="../Img/sevilla2.webp" alt="Río Guadalquivir" title="Río Guadalquivir">
+                    <a href="#foto3" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">El río Guadalquivir y la Torre del Oro</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1">1</a></li>
+                        <li><a href="#foto2" class="activo">2</a></li>
+                        <li><a href="#foto3">3</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="foto3" class="slide">
+                <div class="visor">
+                    <a href="#foto2" class="control"><</a>
+                    <img src="../Img/sevilla3.jpg" alt="Barrio Santa Cruz" title="Barrio de Santa Cruz">
+                    <a href="#foto1" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">Barrio de Santa Cruz</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1">1</a></li>
+                        <li><a href="#foto2">2</a></li>
+                        <li><a href="#foto3" class="activo">3</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
         <section class="bloque-seccion">
             <h2>Monumentos</h2>

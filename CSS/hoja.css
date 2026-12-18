@@ -241,7 +241,7 @@ footer a {
 
 /*Carrusel de imágenes*/
 .carrusel {
-    max-width: 600px;
+    max-width: 650px;
     margin: 20px auto 0 auto;
     text-align: center;
 }
@@ -250,26 +250,54 @@ footer a {
     display: flex;
     overflow: hidden;
     border: 1px solid #cccccc;
+    background-color: #f4f4f4;
 }
 
 .slide {
     min-width: 100%;
-    background-color: #f4f4f4;
     padding: 15px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+    gap: 12px;
 }
 
-.slide img {
+.visor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.visor img {
     width: auto;
     height: 280px;
     max-width: 100%;
-    max-height: 300px;
     display: block;
     margin: 0 auto;
+}
+
+.control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background-color: #1b3b2b;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.control:hover {
+    background-color: #007a33;
+}
+
+.pie-carrusel {
+    display: flex;
+    justify-content: column;
+    align-items: center;
+    gap: 10px;
 }
 
 .pie-foto {
@@ -277,19 +305,28 @@ footer a {
     margin: 0;
 }
 
-.controles-carrusel{
-    margin-top: 2px;
+.paginacion {
+    display: flex;
+    list-style: none;
+    gap: 8px;
 }
-.controles-carrusel a {
+
+.paginacion li a {
     display: inline-block;
-    background-color: #1b3b2b;
-    color: #ffffff;
+    padding: 4px 10px;
     text-decoration: none;
-    padding: 6px 14px;
-    margin: 50px;
+    color: #333333;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
     font-size: 14px;
 }
 
+.paginacion li a.activo {
+    background-color: #1b3b2b;
+    color: #ffffff;
+    border-color: #1b3b2b;
+    font-weight: bold;
+}
 
 
 /*Imágenes de Monumentos*/

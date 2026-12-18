@@ -14,41 +14,62 @@
 
    <div class="zona-central">
     <main class="contenido-ciudad">
-        <section class="bloque-seccion">
-            <h2>Historia de Granada</h2>
-            <p>Granada es una ciudad con una historia única marcada por el encuentro de culturas. Fue un asentamiento íbero y romano llamado Iliberis, pero su época de mayor esplendor llegó durante la Edad Media como capital del Reino Nazarí de Granada, el último reino musulmán de la península ibérica. En este periodo se construyeron la Alhambra y el barrio del Albaicín.</p>
-            <p>En 1492 los Reyes Católicos conquistaron la ciudad, dando paso a una etapa renacentista y barroca en la que se levantaron la Catedral y la Capilla Real. Gracias a este pasado, Granada conserva una mezcla inconfundible de arquitectura islámica y cristiana a los pies de Sierra Nevada.</p>
-            <div class="carrusel">
-                <div class="carrusel-imagenes">
-                    <div id="foto1" class="slide">
-                        <img src="../Img/granda1.jpg" alt="La Alhambra de Granada">
-                        <p class="pie-foto">Vista de la Alhambra con el Patio de los Leones</p>
-                        <div class="controles-carrusel"> 
-                            <a href="#foto3">Anterior</a>
-                            <a href="#foto2">Siguiente</a>
-                        </div>
-                    </div>
+       <section class="bloque-seccion">
+    <h2>Historia de Granada</h2>
+    <p>Granada es una ciudad con una historia única marcada por el encuentro de culturas. Fue un asentamiento íbero y romano llamado Iliberis, pero su época de mayor esplendor llegó durante la Edad Media como capital del Reino Nazarí de Granada, el último reino musulmán de la península ibérica. En este periodo se construyeron la Alhambra y el barrio del Albaicín.</p>
+    <p>En 1492 los Reyes Católicos conquistaron la ciudad, dando paso a una etapa renacentista y barroca en la que se levantaron la Catedral y la Capilla Real. Gracias a este pasado, Granada conserva una mezcla inconfundible de arquitectura islámica y cristiana a los pies de Sierra Nevada.</p>
 
-                    <div id="foto2" class="slide">
-                        <img src="../Img/granada2.jpg" alt="Mirador de San Nicolás">
-                        <p class="pie-foto">El Mirador de San Nicolás</p>
-                        <div class="controles-carrusel">
-                            <a href="#foto1">Anterior</a>
-                            <a href="#foto3">Siguiente</a>
-                        </div>
-                    </div>
-
-                    <div id="foto3" class="slide">
-                        <img src="../Img/granda3.jpg" alt="Carrera del Darro">
-                        <p class="pie-foto">Paseo de los Tristes y Carrera del Darro</p>
-                       <div class="controles-carrusel">
-                            <a href="#foto2">Anterior</a>
-                            <a href="#foto1">Siguiente</a>
-                        </div>
-                    </div>
+    <div class="carrusel">
+        <div class="carrusel-imagenes">
+            <!-- Foto 1 -->
+            <div id="foto1" class="slide">
+                <div class="visor">
+                    <a href="#foto3" class="control"><</a>
+                    <img src="../Img/granada1.jpg" alt="La Alhambra de Granada" title="La Alhambra de Granada">
+                    <a href="#foto2" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">Vista de la Alhambra con el Patio de los Leones</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1" class="activo">1</a></li>
+                        <li><a href="#foto2">2</a></li>
+                        <li><a href="#foto3">3</a></li>
+                    </ul>
                 </div>
             </div>
-        </section>
+            <div id="foto2" class="slide">
+                <div class="visor">
+                    <a href="#foto1" class="control"><</a>
+                    <img src="../Img/granada2.jpg" alt="Mirador de San Nicolás" title="Mirador de San Nicolás">
+                    <a href="#foto3" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">El Mirador de San Nicolás</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1">1</a></li>
+                        <li><a href="#foto2" class="activo">2</a></li>
+                        <li><a href="#foto3">3</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="foto3" class="slide">
+                <div class="visor">
+                    <a href="#foto2" class="control"><</a>
+                    <img src="../Img/granada3.jpg" alt="Carrera del Darro" title="Carrera del Darro">
+                    <a href="#foto1" class="control">></a>
+                </div>
+                <div class="pie-carrusel">
+                    <p class="pie-foto">Paseo de los Tristes y Carrera del Darro</p>
+                    <ul class="paginacion">
+                        <li><a href="#foto1">1</a></li>
+                        <li><a href="#foto2">2</a></li>
+                        <li><a href="#foto3" class="activo">3</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
         <section class="bloque-seccion">
             <h2>Monumentos</h2>
